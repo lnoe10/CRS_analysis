@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+# Code and docs only: input data, derived data and outputs stay out of git
+Input Data/*
+!Input Data/press_method/
+Input Data/press_method/*
+!Input Data/press_method/SOURCE.md
+Output Data/*
+!Output Data/validation_report.md
